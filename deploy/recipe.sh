@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+# Deploy recipe for nathan.day.ag: a Hugo site built from fetched Nostr events.
+#
+# Run by the host deploy watcher (nostr-deploy-watch) after it fast-forwards
+# this checkout to the tip published on Nostr. The watcher owns pulling from the
+# GRASP servers, the public-URL inventory and the post-deploy URL check; this
+# file owns everything specific to building and publishing the site.
+#
+# It replaces scripts/deploy.sh, which ran `git pull --rebase=false` itself. The
+# watcher already fetches every listed server and fast-forwards, and a pull from
+# in here re-introduced the failure mode where git consults only the first origin
+# URL and aborts on a stale ref.
+#
+# Contract:
+#   - runs as the deploy user, with the repository root as the working directory
+#   - exits non-zero on any failure, so the watcher records a failed deploy
+#   - leaves no tracked file modified: a dirty checkout cannot be fast-forwarded
+set -euo pipefail
+
+cd "$(dirname "$0")/.."
+
+APP=nathan-website
+PROD_DIR=/var/www/nathan.day.ag
+log() { printf '[%s] %s\n' "$APP" "$*"; }
+
+if [ -n "$(git status --porcelain)" ]; then
+  log "refusing to deploy: the checkout has modifications"
+  git status --short
+  exit 1
+fi
+
+log "building $(git rev-parse --short HEAD)"
+
+python3 scripts/fetch_nostr_events.py
+
+# Resolving npub/nprofile mentions to profile names needs the relays. A failure
+# must not block the deploy: the templates fall back to a shortened identifier.
+python3 scripts/resolve_nostr_mentions.py --verbose \
+  || log "mention resolution failed; keeping the cached names"
+
+hugo --minify
+
+log "rsyncing public/ to ${PROD_DIR}"
+sudo rsync -a --delete public/ "${PROD_DIR}/"
+
+log "deployed $(git rev-parse --short HEAD)"

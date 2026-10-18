@@ -1,23 +1,12 @@
 #!/bin/bash
+# Kept so existing callers keep working - the VPS cron job in
+# /etc/cron.d/nathan-website, and anyone following AGENTS.md. The deploy steps
+# now live in deploy/recipe.sh, which the deploy watcher also runs.
+#
+# This script no longer pulls. The watcher fetches every listed GRASP server and
+# fast-forwards before running the recipe, and a pull from in here re-introduced
+# the failure mode where git consults only the first origin URL and aborts on a
+# stale ref.
 set -euo pipefail
 
-PROD_DIR="/var/www/nathan.day.ag"
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-PROJECT_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
-
-cd "$PROJECT_ROOT"
-
-echo "=== Starting deployment ==="
-echo ""
-
-git pull --rebase=false
-python3 scripts/fetch_nostr_events.py
-# Resolve the npub/nprofile mentions to profile names for the templates. A
-# relay failure must not block the deploy: the templates fall back to a
-# shortened identifier, so warn and carry on.
-python3 scripts/resolve_nostr_mentions.py --verbose || echo "Warning: Nostr mention resolution failed, keeping cached names"
-hugo --minify
-sudo rsync -av --delete public/ "$PROD_DIR/"
-
-echo ""
-echo "=== Deployment complete ==="
+exec "$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)/deploy/recipe.sh" "$@"
