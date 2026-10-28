@@ -15,10 +15,6 @@ featuredImage = "https://feeds.fountain.fm/xRzQd3loNa0ItnvWXcOz/items/OHszH2HiHD
 
 In this Plebchain Radio episode, I discuss attestations on Nostr and how they enable decentralized webs of trust. We explore the attestr project and the future of reputation systems.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - Nostr attestations protocol

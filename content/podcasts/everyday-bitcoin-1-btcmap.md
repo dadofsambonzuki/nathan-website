@@ -16,10 +16,6 @@ featuredImage = "https://feeds.fountain.fm/y1g27pLFwB2LYx8fLBfD/items/zu1AFzXKEY
 
 The very first episode of Everyday Bitcoin with Keith Meola, where we discuss BTC Map and how it helps people use Bitcoin in their everyday lives.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - BTC Map introduction

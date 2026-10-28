@@ -13,7 +13,3 @@ video_url = "https://www.youtube.com/watch?v=KqT8UeD27DM"
 ## Overview
 
 I gave a brief introduction to [BTC Map](https://btcmap.org/) and then walked people how to add/edit Bitcoin tags on [OpenStreetMap](https://openstreetmap.org/) so that they themselves could become [Shadowy Supertaggers](https://gitea.btcmap.org/teambtcmap/btcmap-general/wiki/Tagging-Merchants#shadowy-supertaggers-).
-
-## Resources
-
-{{< presentation-links >}}

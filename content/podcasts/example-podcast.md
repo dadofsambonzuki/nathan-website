@@ -24,10 +24,6 @@ This is where you can write a summary of the podcast episode.
 - Topic 2
 - Topic 3
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Show Notes
 
 Add detailed show notes, timestamps, and links mentioned in the episode here.

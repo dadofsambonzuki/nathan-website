@@ -17,7 +17,3 @@ This is where you can write a detailed description of your presentation.
 - Main topic 1
 - Main topic 2
 - Main topic 3
-
-## Resources
-
-{{< presentation-links >}}

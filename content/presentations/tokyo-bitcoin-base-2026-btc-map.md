@@ -12,7 +12,3 @@ slides_url = "https://docs.google.com/presentation/d/1gjvFlckxwhNnLdx7b9d8BCBnqn
 ## Overview
 
 I discuss why SPEND > HODL and why Gresham's law is misunderstood by the majority of Bitcoiners.
-
-## Resources
-
-{{< presentation-links >}}

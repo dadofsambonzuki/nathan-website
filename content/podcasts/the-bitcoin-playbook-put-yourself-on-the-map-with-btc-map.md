@@ -14,10 +14,6 @@ featuredImage = "https://artwork.captivate.fm/5c6e21f0-2ff1-40cf-a8d8-adc4fd6e1e
 
 Join Josh Friedeman and I as we discuss how merchants accepting Bitcoin can put themselves on the map using BTC Map.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - How to add your business to BTC Map

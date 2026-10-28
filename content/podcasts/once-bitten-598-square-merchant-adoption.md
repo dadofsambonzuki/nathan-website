@@ -16,10 +16,6 @@ featuredImage = "https://feeds.fountain.fm/sokYhfsuGnDIQ10FLdqm/files/COVER_ART-
 
 Daniel Prince interviews me about the latest developments on BTC Map, including Square's update enabling Bitcoin payments for all eligible sellers. We dive into the intersection of BTC Maps, Square's Bitcoin integration, Nostr, Value for Value, and the role of AI in Bitcoin adoption.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - BTC Maps recent developments and growth

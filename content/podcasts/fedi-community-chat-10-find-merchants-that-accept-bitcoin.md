@@ -14,7 +14,3 @@ featuredImage = "https://i.ytimg.com/vi/e4eGOIAN53I/hqdefault.jpg"
 ## Episode Summary
 
 I sit down with Frank Corva at Fedi where we discuss their BTC Map mini app and how it's used within Fedi communities across the planet.
-
-## Listen
-
-{{< podcast-links >}}

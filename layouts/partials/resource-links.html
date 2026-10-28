@@ -1,0 +1,32 @@
+{{- /* Resource links (podcast listening options and presentation recordings/slides).
+       Rendered by the single layouts at the top of the page, so no content file
+       needs to place a shortcode. */ -}}
+{{- $p := .Params -}}
+{{- if or $p.fountain_url $p.youtube_url $p.spotify_url $p.apple_podcasts_url $p.audio_url $p.slides_url $p.video_url $p.resources_url -}}
+<ul class="resource-links">
+  {{- with $p.fountain_url }}
+  <li><i class="fa-solid fa-bolt" aria-hidden="true"></i> <a href="{{ . }}" class="external-link" target="_blank" rel="noopener">Listen on Fountain</a></li>
+  {{- end }}
+  {{- with $p.youtube_url }}
+  <li><i class="fa-brands fa-youtube" aria-hidden="true"></i> <a href="{{ . }}" class="external-link" target="_blank" rel="noopener">Watch on YouTube</a></li>
+  {{- end }}
+  {{- with $p.spotify_url }}
+  <li><i class="fa-brands fa-spotify" aria-hidden="true"></i> <a href="{{ . }}" class="external-link" target="_blank" rel="noopener">Listen on Spotify</a></li>
+  {{- end }}
+  {{- with $p.apple_podcasts_url }}
+  <li><i class="fa-brands fa-apple" aria-hidden="true"></i> <a href="{{ . }}" class="external-link" target="_blank" rel="noopener">Listen on Apple Podcasts</a></li>
+  {{- end }}
+  {{- with $p.audio_url }}
+  <li><i class="fa-solid fa-podcast" aria-hidden="true"></i> <a href="{{ . }}" class="external-link" target="_blank" rel="noopener">Listen</a></li>
+  {{- end }}
+  {{- with $p.slides_url }}
+  <li><i class="fa-solid fa-display" aria-hidden="true"></i> <a href="{{ . }}" class="external-link" target="_blank" rel="noopener">View Slides</a></li>
+  {{- end }}
+  {{- with $p.video_url }}
+  <li><i class="fa-solid fa-video" aria-hidden="true"></i> <a href="{{ . }}" class="external-link" target="_blank" rel="noopener">Watch Recording</a></li>
+  {{- end }}
+  {{- with $p.resources_url }}
+  <li><i class="fa-solid fa-link" aria-hidden="true"></i> <a href="{{ . }}" class="external-link" target="_blank" rel="noopener">Additional Resources</a></li>
+  {{- end }}
+</ul>
+{{- end -}}

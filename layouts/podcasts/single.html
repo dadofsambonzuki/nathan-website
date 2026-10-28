@@ -30,6 +30,7 @@
       </header>
 
       <div class="post-content">
+        {{ partial "resource-links.html" . }}
         {{ with .Params.featuredImage }}
           <img src="{{ . }}" alt="{{ $.Title }}" style="max-width: 50%; height: auto; margin: 2rem 0;"/>
         {{ end }}

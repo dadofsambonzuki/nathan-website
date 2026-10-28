@@ -13,7 +13,3 @@ video_url = "https://zoom.us/rec/play/6i0tvrhtliNJXRs5Y98m6DCJ7lcaAmCoD6q9JDAaGE
 ## Overview
 
 The final pitch for Attestr as part of the Nosfabica Wotathon, ultimately winning the judges special 'NIP-85 Excellence' prize.
-
-## Resources
-
-{{< presentation-links >}}

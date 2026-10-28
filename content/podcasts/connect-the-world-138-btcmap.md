@@ -13,10 +13,6 @@ featuredImage = "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_upload
 
 An in-depth conversation about BTC Map on the Connect The World podcast, exploring how we're mapping Bitcoin adoption globally.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - BTC Map project overview

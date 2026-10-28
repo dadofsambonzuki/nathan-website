@@ -13,8 +13,3 @@ video_url = ""
 ## Overview
 
 A more technical presentation where I first introduced the [Attestation NIP](https://nostrhub.io/naddr1qvzqqqrcvypzp384u7n44r8rdq74988lqcmggww998jjg0rtzfd6dpufrxy9djk8qy28wumn8ghj7un9d3shjtnyv9kh2uewd9hsqrrpw36x2um5v96xjmmwwvuhdk8z) and how it can be used in conjunction with Proof-of-Place for BTC Map.
-
-## Resources
-
-{{< presentation-links >}}
-

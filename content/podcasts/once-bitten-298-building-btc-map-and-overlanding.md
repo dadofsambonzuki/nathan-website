@@ -14,10 +14,6 @@ featuredImage = "https://feeds.fountain.fm/sokYhfsuGnDIQ10FLdqm/files/COVER_ART-
 
 I sit down with my good friend Daniel Prince where we discuss building BTC Map and my overlanding experiences.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - Building and growing BTC Map

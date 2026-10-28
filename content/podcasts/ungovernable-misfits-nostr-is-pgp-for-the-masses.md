@@ -13,10 +13,6 @@ featuredImage = "https://assets.podhome.fm/df3c7f87-bdab-41fe-1438-08dbf068e250/
 
 A discussion on Ungovernable Misfits about how Nostr brings PGP-level cryptography to the masses in an accessible way.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - Nostr protocol fundamentals

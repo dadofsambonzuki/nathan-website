@@ -18,7 +18,3 @@ featuredImage = "/images/roxom.png"
 ## Episode Summary
 
 I joined Susie Violet-Ward and Nat 'Atlas' Cole and we talked Bitfest and Square merchant adoption.
-
-## Listen
-
-{{< podcast-links >}}

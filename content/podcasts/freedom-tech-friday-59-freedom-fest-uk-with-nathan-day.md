@@ -21,10 +21,6 @@ Listeners get 21% off Bitfest tickets with the code **UNGOVERNABLE** at [bitfest
 
 We also got into the eight-ton overland camper mining three terahash off solar, the state of merchant adoption on BTC Map, the wrench-attack risk merchants take on by being on a map, and how Omarchy, OpenCode and Hermes have turned me into a prolific vibe coder.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - Freedom Fest alongside Bitfest, and why the two are ticketed separately

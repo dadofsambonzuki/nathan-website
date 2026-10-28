@@ -13,7 +13,3 @@ video_url = "https://www.youtube.com/watch?v=VO3pdA9P5As"
 ## Overview
 
 The first conference where BTC Map was presented. I cover why BTC Map will become _the_ map and why Bitcoiners should SPEDN their bitcoin.
-
-## Resources
-
-{{< presentation-links >}}
