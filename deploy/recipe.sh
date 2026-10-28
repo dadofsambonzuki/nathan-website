@@ -33,6 +33,14 @@ fi
 
 log "building $(git rev-parse --short HEAD)"
 
+# A clone made without --recurse-submodules has an empty themes/hugo-coder, and
+# Hugo then exits 0 having written zero-byte pages - the rsync below would
+# replace the live site with nothing. Fetch the theme when it is missing.
+if [ ! -f themes/hugo-coder/theme.toml ]; then
+  log "theme submodule missing; initialising it"
+  git submodule update --init --recursive
+fi
+
 python3 scripts/fetch_nostr_events.py
 
 # Resolving npub/nprofile mentions to profile names needs the relays. A failure
@@ -41,6 +49,15 @@ python3 scripts/resolve_nostr_mentions.py --verbose \
   || log "mention resolution failed; keeping the cached names"
 
 hugo --minify
+
+# The same missing-theme build also leaves a public/ full of 0-byte pages, and
+# hugo still exits 0. Check the output rather than the exit code, so a broken
+# build fails the deploy instead of emptying the live site.
+if [ ! -s public/index.html ] || [ -n "$(find public -name index.html -size 0 -print -quit)" ]; then
+  log "refusing to deploy: the build produced empty pages"
+  find public -name index.html -size 0 | head -5
+  exit 1
+fi
 
 log "rsyncing public/ to ${PROD_DIR}"
 sudo rsync -a --delete public/ "${PROD_DIR}/"
