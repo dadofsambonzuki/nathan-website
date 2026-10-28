@@ -18,7 +18,3 @@ What does it mean to be human online? In an age of AI agents posting, interactin
 On Nostr, bots are first-class citizens. The problem isn't that they exist, it's that we have no native way to tell who is who they claim to be. I trace my path from BTC Map's proof-of-place to the attestation primitives that grew out of that work, and now to the Person NIP I'm preparing to publish. David comes at the same problem from the other side: tags and decentralized lists, community-curated structures where web-of-trust scoring filters the spam by default.
 
 The two approaches turn out to be complementary. The conversation maps the natural progression – proof of person, then proof of profession, then proof of competence – and lands on the inversion underneath it all: first-person credentials, issued by sovereign individuals and verified by the people who actually know them.
-
-## Listen
-
-{{< podcast-links >}}

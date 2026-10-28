@@ -17,7 +17,3 @@ fountain_url = ""
 ## Episode Summary
 
 I catch-up with Lance and Nasco to discuss global Bitcoin merchant adoption and here how things are going on the ground in Bulgaria with Ordermoon.
-
-## Listen
-
-{{< podcast-links >}}

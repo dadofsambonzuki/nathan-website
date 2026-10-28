@@ -14,10 +14,6 @@ featuredImage = "https://feeds.fountain.fm/xRzQd3loNa0ItnvWXcOz/items/zgzXHdSMYm
 
 In this episode of Plebchain Radio, I discuss how we're putting Nostr on the map and putting the map on Nostr with the hosts QW and Avi Burra.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - BTC Map and Nostr integration

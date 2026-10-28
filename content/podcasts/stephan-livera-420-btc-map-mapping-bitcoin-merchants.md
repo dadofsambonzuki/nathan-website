@@ -15,10 +15,6 @@ featuredImage = "https://d3t3ozftmdmh3i.cloudfront.net/production/podcast_upload
 
 Episode 420 of the Stephan Livera Podcast where I discuss BTC Map, how it helps map Bitcoin merchants globally, and the importance of building circular economies.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - BTC Map project overview and mission

@@ -13,7 +13,3 @@ video_url = ""
 ## Overview
 
 I discuss why Bitcoin should be used as 'Everyday Money' and how BTC Map helps move us towards that goal along with why I think the Internet is broken and what we can do to restore it to its former Web 1.0 glory.
-
-## Resources
-
-{{< presentation-links >}}

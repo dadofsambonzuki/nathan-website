@@ -18,7 +18,3 @@ Where is Bitcoin actually accepted? This talk answers that from the ground up, u
 - The adoption landscape as it stands: which countries and communities are growing, which have stalled, and how recently each place was verified
 
 Every figure in the deck is generated from the live dataset rather than typed by hand.
-
-## Resources
-
-{{< presentation-links >}}

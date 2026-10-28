@@ -16,10 +16,6 @@ featuredImage = "https://feeds.fountain.fm/0Mh804AKI3yaq86kDWTp/files/COVER_ART-
 
 Episode 93 of the Free Cities Podcast with my friend Tim Allen where we discuss overlanding adventures, self-sovereign identity, and Bitcoin adoption around the world.
 
-## Listen
-
-{{< podcast-links >}}
-
 ## Topics Covered
 
 - Overlanding and travel experiences

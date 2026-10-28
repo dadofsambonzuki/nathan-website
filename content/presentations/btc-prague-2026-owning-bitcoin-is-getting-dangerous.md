@@ -27,7 +27,3 @@ What came up:
 - Self-censoring isn't sovereignty — go and spend Bitcoin, just don't buy a coffee from your cold storage.
 - Digital ID lands in the EU this autumn: how do you keep keys private when internet access is tied to an identity? Nostr identities, BitChat over Bluetooth mesh, Meshtastic and FIPS as a permissionless replacement for DNS all came up.
 - Inheritance is the hardest part of the whole problem. My kids run GrapheneOS phones and VPNs and get their allowance in Bitcoin — equipping them with the sovereign mindset rather than surveilling them.
-
-## Resources
-
-{{< presentation-links >}}

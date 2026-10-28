@@ -17,8 +17,3 @@ fountain_url = ""
 ## Episode Summary
 
 Ben Arc grabs me to talk through how I use LNbits across a variety of projects.
-
-## Listen
-
-{{< podcast-links >}}
-

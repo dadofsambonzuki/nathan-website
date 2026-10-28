@@ -28,7 +28,3 @@ What we covered:
 - What doesn't work: mailing people The Bitcoin Standard, or going in too hard in the manic phase right after you discover Bitcoin. What worked for me was free Bitcoin for kids' courses in Bansko — parents lurked at the back of the room and got orange pilled through their children.
 - Misconceptions, and how to handle them: "Bitcoin is bad for the environment" takes a deep breath and a person-to-person conversation rather than an argument, and we had a long education job with OpenStreetMap moderators when "the crypto bros" first started tagging merchants.
 - Richard closed on Run for Hal — the Run For Hal challenge every 10 January, and Bitcoin Runners' anniversary runs, raising money for ALS research in Hal Finney's memory.
-
-## Resources
-
-{{< presentation-links >}}

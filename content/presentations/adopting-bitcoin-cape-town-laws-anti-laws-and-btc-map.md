@@ -13,7 +13,3 @@ video_url = "https://www.youtube.com/watch?v=g3Ei2Xnqwyc"
 ## Overview
 
 I dispel some myths about Gresham's Law and give an overview of current bitcoin adoption globally.
-
-## Resources
-
-{{< presentation-links >}}

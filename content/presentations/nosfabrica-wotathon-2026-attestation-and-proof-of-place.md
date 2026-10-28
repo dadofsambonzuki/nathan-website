@@ -13,7 +13,3 @@ video_url = "https://zoom.us/rec/share/o6238E2FCdTuiK4ZvCPbMD7hDEWFaBr0diY7TppfI
 ## Overview
 
 I introduced the [Attestation NIP](https://nostrhub.io/naddr1qvzqqqrcvypzp384u7n44r8rdq74988lqcmggww998jjg0rtzfd6dpufrxy9djk8qy28wumn8ghj7un9d3shjtnyv9kh2uewd9hsqrrpw36x2um5v96xjmmwwvuhdk8z) and it's origin story in building out Proof-of-Place for BTC Map.
-
-## Resources
-
-{{< presentation-links >}}
