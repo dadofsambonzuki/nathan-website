@@ -239,6 +239,10 @@ scheduled run looks like it didn't happen.
 ## Development Commands
 
 ```bash
+# First checkout: the theme is a submodule, and without it hugo still exits 0
+# while writing 0-byte pages into public/
+git submodule update --init --recursive
+
 # Preview locally
 hugo server -D
 
