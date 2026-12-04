@@ -60,6 +60,13 @@ if [ ! -s public/index.html ] || [ -n "$(find public -name index.html -size 0 -p
 fi
 
 log "rsyncing public/ to ${PROD_DIR}"
-sudo rsync -a --delete public/ "${PROD_DIR}/"
+# No sudo. The web root belongs to the deploy user, and this recipe runs from a
+# systemd oneshot with no TTY, so `sudo` here is not a prompt a person can
+# answer - it aborts with "pam_unix(sudo:auth): auth could not identify password
+# for [ubuntu]" and the site keeps serving the previous build. Keep the recipe
+# free of privilege it does not need; if the web root ever stops being writable
+# by the deploy user, that is an ownership problem to fix on the host, not a
+# reason to reach for sudo here.
+rsync -a --delete public/ "${PROD_DIR}/"
 
 log "deployed $(git rev-parse --short HEAD)"
